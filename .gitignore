@@ -1,0 +1,33 @@
+# ── Runtime dependencies ──────────────────────────────────────────────────────
+node_modules/
+
+# ── TypeScript source — NOT distributed, pre-built obfuscated dist/ is pushed ─
+source/
+sypher/
+fca-unofficial/
+axera-fca/
+tsconfig.json
+
+# ── Replit-internal — not relevant to end users ───────────────────────────────
+.replit
+replit.md
+replit.nix
+.codesandbox/
+attached_assets/
+exocore.txt
+
+# ── Sensitive runtime data — each user creates their own on first boot ─────────
+.env
+owner.json
+pin.json
+bot-creds.json
+.dashboard-users.json
+botstate.json
+appstate.json
+telegram-groups.json
+custom-commands.json
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.tsbuildinfo
+*.log
+.DS_Store

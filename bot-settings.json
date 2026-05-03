@@ -1,0 +1,34 @@
+{
+  "discord": {
+    "prefix": "/",
+    "subprefix": [],
+    "botName": "Sypher",
+    "botFix": "v3",
+    "bio": "SypherAI — Multi-platform bot",
+    "autoRename": true
+  },
+  "telegram": {
+    "prefix": "/",
+    "subprefix": [],
+    "botName": "Sypher",
+    "botFix": "v3",
+    "bio": "SypherAI — Multi-platform bot",
+    "autoRename": true
+  },
+  "fca": {
+    "prefix": "/",
+    "subprefix": [],
+    "botName": "Sypher",
+    "botFix": "v3",
+    "bio": "SypherAI — Multi-platform bot",
+    "autoRename": true
+  },
+  "pagebot": {
+    "prefix": "/",
+    "subprefix": [],
+    "botName": "Sypher",
+    "botFix": "v3",
+    "bio": "SypherAI — Multi-platform bot",
+    "autoRename": true
+  }
+}
