@@ -4,9 +4,8 @@
   "description": "A revolutionary version of former HoshinoBETA developed by Francis Loyd Raval.",
   "scripts": {
     "build": "tsc && tsc-alias",
-    "obfuscate": "node scripts/obfuscate.js",
     "start": "node dist/source/sypher.js",
-    "dev": "npm run build:dashboard && npm run build && npm run obfuscate && npm start",
+    "dev": "npm run build:dashboard && npm run build && npm start",
     "dev:dashboard": "cd source/dashboard && node ../../node_modules/.bin/vite --host",
     "build:dashboard": "cd source/dashboard && node ../../node_modules/.bin/vite build",
     "preview:dashboard": "cd source/dashboard && node ../../node_modules/.bin/vite preview"
@@ -55,7 +54,6 @@
     "@types/react": "^18.3.20",
     "@types/react-dom": "^18.3.6",
     "@vitejs/plugin-react": "^4.4.1",
-    "javascript-obfuscator": "^4.1.1",
     "tsc-alias": "^1.8.17",
     "typescript": "^5.8.3",
     "vite": "^6.3.4"
